@@ -64,7 +64,7 @@ The Product service uses .proto files to define the data structure. This ensures
 
 
 ## 📂 Project Structure
-
+```bash
 my-workspace/
 ├── apps/
 │   ├── api-gateway/     # Entry point
@@ -74,6 +74,6 @@ my-workspace/
 │   └── user-service/    # User Management
 ├── libs/                # Shared interfaces and utils
 └── proto/               # Protocol Buffer definitions
-
+```
 ---
 Created with ❤️ by Faran
